@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/meenashreej-cmd/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/meenashreej-cmd/leetcode/tree/master/2932-maximum-strong-pair-xor-i) |
+| [3206-alternating-groups-i](https://github.com/meenashreej-cmd/leetcode/tree/master/3206-alternating-groups-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2932-maximum-strong-pair-xor-i](https://github.com/meenashreej-cmd/leetcode/tree/master/2932-maximum-strong-pair-xor-i) |
+| [3206-alternating-groups-i](https://github.com/meenashreej-cmd/leetcode/tree/master/3206-alternating-groups-i) |
 ## String
 |  |
 | ------- |
