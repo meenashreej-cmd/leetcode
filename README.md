@@ -33,4 +33,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2932-maximum-strong-pair-xor-i](https://github.com/meenashreej-cmd/leetcode/tree/master/2932-maximum-strong-pair-xor-i) |
+## String
+|  |
+| ------- |
+| [0058-length-of-last-word](https://github.com/meenashreej-cmd/leetcode/tree/master/0058-length-of-last-word) |
 <!---LeetCode Topics End-->
