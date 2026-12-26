@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/meenashreej-cmd/leetcode/tree/master/0002-add-two-numbers) |
 | [1512-number-of-good-pairs](https://github.com/meenashreej-cmd/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
@@ -39,4 +40,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/meenashreej-cmd/leetcode/tree/master/0058-length-of-last-word) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/meenashreej-cmd/leetcode/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/meenashreej-cmd/leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
